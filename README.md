@@ -362,4 +362,7 @@ npm run dev
 
 ---
 
+
+List to do 
+  - More stocks 
 © 2026 Quantix Portfolio & Autonomous Day Trading System · พัฒนาสำหรับโครงงานปริญญานิพนธ์วิศวกรรมคอมพิวเตอร์ / วิทยาการคอมพิวเตอร์ (Senior Project)
